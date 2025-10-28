@@ -3,6 +3,11 @@ import './App.css';
 
 function App() {
   return (
+    <p>Welcome to my React App!</p> );
+
+
+/* function App() {
+  return (
     <div className="App">
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
@@ -15,11 +20,10 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          Learn React   
         </a>
       </header>
     </div>
   );
-}
-
-export default App;
+}*/
+} export default App;
